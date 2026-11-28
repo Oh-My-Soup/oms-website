@@ -111,3 +111,10 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Agent rules and skills
+.agents/
+
+# SvelteKit output
+.svelte-kit/
+build/
